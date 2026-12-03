@@ -13,6 +13,10 @@ p <- ggplot(penguins, aes(x = species, y = body_mass_g)) +
   geom_boxplot() +
   labs(x = "Species", y = "Body mass (g)")
 
+pingu <- plot(x = penguins$bill_length_mm, y = penguins$bill_depth_mm)
+
+ggsave("output/pingu.png", pingu)
+
 # save the plot
 ggsave("output/body_mass.png", p)
 
