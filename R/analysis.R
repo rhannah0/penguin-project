@@ -15,3 +15,10 @@ p <- ggplot(penguins, aes(x = species, y = body_mass_g)) +
 
 # save the plot
 ggsave("output/body_mass.png", p)
+
+# mean body mass by species and sex
+aggregate(body_mass_g ~ species + sex, data = penguins, FUN = mean)
+
+
+cat(git_diff()$patch)
+
